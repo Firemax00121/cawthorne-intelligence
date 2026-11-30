@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "94.94",
+    "price": "96.20",
     "verified_date": "30 NOV",
     "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-11-30T02:37:28Z",
+    "refreshed_at_utc": "2026-11-30T06:19:24Z",
     "observation_date_utc": "2026-11-30",
     "observation_type": "Front-month Brent crude futures reported intraday observation",
     "source_url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
-    "observation_time_note": "Reuters reports January Brent at $94.94/bbl at 01:29 GMT on November 30, down $0.50 or 0.52%; not a settlement.",
+    "observation_time_note": "Reuters reports January Brent at $96.20/bbl at 04:03 GMT on November 30, up $0.76 or 0.80%; not a settlement.",
     "contract_month": "2027-01"
   },
   "cawthorne_tender": {
@@ -28,5 +28,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-11-27T02:36:06Z",
-  "terminal_status_date_chicago": "2026-11-29"
+  "terminal_status_date_chicago": "2026-11-30"
 }
