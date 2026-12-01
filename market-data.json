@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.72",
+    "price": "91.96",
     "verified_date": "01 DEC",
-    "source_label": "Dow Jones / WSJ",
+    "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-01T04:37:30Z",
+    "refreshed_at_utc": "2026-12-01T06:39:12Z",
     "observation_date_utc": "2026-12-01",
     "observation_type": "February 2027 Brent crude futures reported intraday observation",
-    "source_url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e",
-    "observation_time_note": "Dow Jones reporting carried by WSJ at 01:18 GMT on December 1 quotes front-month Brent at $90.72/bbl, up 0.3%. Intraday reported observation, not settlement; exact trade timestamp not supplied.",
+    "source_url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/",
+    "observation_time_note": "Reuters reported Brent futures at $91.96/bbl, up 1.7%, by 05:25 GMT on December 1. Intraday observation, not settlement.",
     "contract_month": "2027-02"
   },
   "cawthorne_tender": {
@@ -28,5 +28,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-11-30T21:12:53Z",
-  "terminal_status_date_chicago": "2026-11-30"
+  "terminal_status_date_chicago": "2026-12-01"
 }
