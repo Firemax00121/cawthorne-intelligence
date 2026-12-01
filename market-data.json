@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "94.28",
+    "price": "94.79",
     "verified_date": "01 DEC",
     "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-01T18:16:46Z",
+    "refreshed_at_utc": "2026-12-01T21:21:26Z",
     "observation_date_utc": "2026-12-01",
-    "observation_type": "Brent crude futures reported intraday observation",
+    "observation_type": "Brent crude futures reported settlement",
     "source_url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/",
-    "observation_time_note": "Reuters reported Brent futures at $94.28/bbl, up $3.84 or 4.25%, at 17:27 GMT on December 1. Intraday observation, not settlement."
+    "observation_time_note": "Reuters reported Brent futures settled at $94.79/bbl on December 1, 2026. Exact settlement timestamp not specified."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
