@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.44",
-    "verified_date": "30 NOV",
+    "price": "90.66",
+    "verified_date": "01 DEC",
     "source_label": "Reuters",
-    "status_label": "REPORTED · SETTLEMENT",
-    "refreshed_at_utc": "2026-12-01T01:34:06Z",
-    "observation_date_utc": "2026-11-30",
-    "observation_type": "February 2027 Brent crude futures reported daily settlement",
-    "source_url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
-    "observation_time_note": "Reuters reports February Brent settled at $90.44/bbl on November 30, down around $0.40 for that contract. Expiring January settled at $95.66; the contract rollover difference is not a daily price change. Exact settlement time not supplied.",
+    "status_label": "REPORTED · FUTURES",
+    "refreshed_at_utc": "2026-12-01T02:43:22Z",
+    "observation_date_utc": "2026-12-01",
+    "observation_type": "February 2027 Brent crude futures reported intraday observation",
+    "source_url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/",
+    "observation_time_note": "Reuters reports Brent at $90.66/bbl, up $0.22, by 01:00 GMT on December 1 (November 30, 19:00 Chicago). Intraday observation, not settlement.",
     "contract_month": "2027-02"
   },
   "cawthorne_tender": {
