@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "96.30",
+    "price": "95.55",
     "verified_date": "02 DEC",
     "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-02T11:35:12Z",
+    "refreshed_at_utc": "2026-12-02T15:19:20Z",
     "observation_date_utc": "2026-12-02",
     "observation_type": "Brent crude futures reported intraday observation",
     "source_url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
-    "observation_time_note": "Reuters reported Brent crude futures at $96.30/bbl at 11:05 GMT on December 2, 2026."
+    "observation_time_note": "Reuters reported Brent crude futures at $95.55/bbl at 14:08 GMT on December 2, 2026, up $0.76 (0.80%)."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
