@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "95.53",
+    "price": "95.37",
     "verified_date": "03 DEC",
     "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-03T02:29:58Z",
+    "refreshed_at_utc": "2026-12-03T06:26:46Z",
     "observation_date_utc": "2026-12-03",
     "observation_type": "Brent crude futures reported intraday observation",
     "source_url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
-    "observation_time_note": "Reuters reported February Brent crude futures at $95.53/bbl at 02:05 GMT on December 3, 2026."
+    "observation_time_note": "Reuters reported February Brent crude futures at $95.37/bbl at 03:57 GMT on December 3, 2026."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-11-30T21:12:53Z",
-  "terminal_status_date_chicago": "2026-12-02"
+  "terminal_status_date_chicago": "2026-12-03"
 }
