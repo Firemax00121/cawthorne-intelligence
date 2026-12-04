@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "91.67",
+    "price": "91.63",
     "verified_date": "04 DEC",
-    "source_label": "Reuters",
-    "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-04T20:12:38Z",
+    "source_label": "Dow Jones / WSJ",
+    "status_label": "SETTLEMENT · FUTURES",
+    "refreshed_at_utc": "2026-12-04T21:47:23Z",
     "observation_date_utc": "2026-12-04",
-    "observation_type": "Brent crude futures reported intraday observation",
-    "source_url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
-    "observation_time_note": "Reuters reported Brent crude futures at $91.67/bbl at 1917 GMT on December 4, 2026, down $1.27 (1.37%)."
+    "observation_type": "Brent crude futures reported daily settlement",
+    "source_url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97",
+    "observation_time_note": "Dow Jones / WSJ reported December 4 Brent futures settlement at $91.63/bbl, down 1.4%, in its 15:47 ET market update. FinancialJuice reported the settlement at 19:47 UTC, down $1.31 (1.41%); publication time is not the exchange settlement timestamp."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
