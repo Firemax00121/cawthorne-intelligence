@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.62",
+    "price": "90.44",
     "verified_date": "04 DEC",
     "source_label": "Reuters",
     "status_label": "REPORTED · FUTURES",
-    "refreshed_at_utc": "2026-12-04T13:26:12Z",
+    "refreshed_at_utc": "2026-12-04T14:57:01Z",
     "observation_date_utc": "2026-12-04",
     "observation_type": "Brent crude futures reported intraday observation",
     "source_url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
-    "observation_time_note": "Reuters reported Brent crude futures at $90.62/bbl at 12:16 GMT on December 4, 2026, down $2.32 (2.5%)."
+    "observation_time_note": "Reuters reported Brent crude futures at $90.44/bbl at 13:32 GMT on December 4, 2026, down $2.50 (2.7%)."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
