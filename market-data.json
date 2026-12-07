@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "93.73",
+    "price": "91.90",
     "verified_date": "07 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-07T11:42:06Z",
+    "refreshed_at_utc": "2026-12-07T13:45:05Z",
     "observation_date_utc": "2026-12-07",
     "observation_type": "Reuters reported Brent crude futures quotation",
     "source_url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
-    "observation_time_note": "Reuters reported Brent crude futures at $93.73/bbl at 10:15 GMT on December 7, 2026. Reported trading quotation, not settlement; contract month not specified in report."
+    "observation_time_note": "Reuters reported Brent crude futures at $91.90/bbl at 12:20 GMT on December 7, 2026, up $0.27 (0.3%). Reported trading quotation, not settlement; contract month not specified in report."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
