@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.34",
+    "price": "89.50",
     "verified_date": "08 DEC",
-    "source_label": "REUTERS · BRENT",
+    "source_label": "ICE · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-08T02:26:51Z",
+    "refreshed_at_utc": "2026-12-08T06:09:24Z",
     "observation_date_utc": "2026-12-08",
-    "observation_type": "Reuters reported Brent crude futures intraday quotation",
-    "source_url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-    "observation_time_note": "Reuters reported Brent at $89.34/bbl by 01:15 GMT on December 8, 2026, down $0.55 (0.61%). Intraday quotation, not settlement."
+    "observation_type": "ICE February 2027 Brent crude futures last trade (delayed)",
+    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018436",
+    "observation_time_note": "ICE reported February 2027 Brent at $89.50/bbl at 01:48 GMT on December 8, 2026. Last trade, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-12-07T22:21:05Z",
-  "terminal_status_date_chicago": "2026-12-07"
+  "terminal_status_date_chicago": "2026-12-08"
 }
