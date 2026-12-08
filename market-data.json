@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.89",
-    "verified_date": "07 DEC",
+    "price": "89.34",
+    "verified_date": "08 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-07T21:45:49Z",
-    "observation_date_utc": "2026-12-07",
-    "observation_type": "Reuters reported Brent crude futures settlement",
-    "source_url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
-    "observation_time_note": "Reuters reported Brent settled at $89.89/bbl on December 7, 2026, down 1.9%. Exact settlement time and contract month not specified in retrieved report."
+    "refreshed_at_utc": "2026-12-08T02:26:51Z",
+    "observation_date_utc": "2026-12-08",
+    "observation_type": "Reuters reported Brent crude futures intraday quotation",
+    "source_url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+    "observation_time_note": "Reuters reported Brent at $89.34/bbl by 01:15 GMT on December 8, 2026, down $0.55 (0.61%). Intraday quotation, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
