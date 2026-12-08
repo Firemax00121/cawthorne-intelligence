@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.09",
+    "price": "90.65",
     "verified_date": "08 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-08T11:15:02Z",
+    "refreshed_at_utc": "2026-12-08T12:57:49Z",
     "observation_date_utc": "2026-12-08",
     "observation_type": "Brent crude futures reported intraday quotation",
     "source_url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-    "observation_time_note": "Reuters reported Brent crude futures at $90.09/bbl at 10:02 GMT on December 8, 2026, up $0.20 or 0.22%. Intraday quotation, not settlement."
+    "observation_time_note": "Reuters reported Brent crude futures at $90.65/bbl at 11:25 GMT on December 8, 2026, up $0.76 or 0.85%. Intraday quotation, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
