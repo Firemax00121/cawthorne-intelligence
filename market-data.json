@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.72",
+    "price": "90.20",
     "verified_date": "09 DEC",
     "source_label": "Reuters · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-09T10:47:40Z",
+    "refreshed_at_utc": "2026-12-09T11:47:40Z",
     "observation_date_utc": "2026-12-09",
     "observation_type": "Reuters reported Brent crude futures intraday quotation",
-    "source_url": "https://live.euronext.com/en/financial-news/oil-prices-little-changed-amid-us-crude-stocks-rise-shipping-risks",
-    "observation_time_note": "Reuters reported $90.72/bbl by 0711 GMT December 9, 2026, down 3 cents (0.03%). Intraday, not settlement."
+    "source_url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
+    "observation_time_note": "Reuters reported $90.20/bbl by 1051 GMT December 9, 2026, down 55 cents (0.6%). Intraday, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
