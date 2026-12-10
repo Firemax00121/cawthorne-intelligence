@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.70",
-    "verified_date": "09 DEC",
+    "price": "89.55",
+    "verified_date": "10 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-09T20:47:40Z",
-    "observation_date_utc": "2026-12-09",
-    "observation_type": "Brent crude futures daily settlement reported by Reuters",
-    "source_url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
-    "observation_time_note": "December 9, 2026 settlement $89.70/bbl, down $1.05 (1.16%), as reported by Reuters. Exact settlement timestamp not supplied."
+    "refreshed_at_utc": "2026-12-10T02:47:40Z",
+    "observation_date_utc": "2026-12-10",
+    "observation_type": "Brent crude futures intraday quotation reported by Reuters",
+    "source_url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
+    "observation_time_note": "December 10, 2026 at 02:27 GMT, $89.55/bbl, down $0.15 (0.17%), as reported by Reuters."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
