@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.96",
+    "price": "90.38",
     "verified_date": "10 DEC",
-    "source_label": "FT · BRENT",
+    "source_label": "Reuters · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-10T10:47:39Z",
+    "refreshed_at_utc": "2026-12-10T14:47:43Z",
     "observation_date_utc": "2026-12-10",
-    "observation_type": "Brent crude oil intraday market quotation reported by Financial Times market data",
-    "source_url": "https://markets.ft.markitdigital.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
-    "observation_time_note": "December 10, 2026 at 09:32 GMT, $89.96/bbl, up $0.26 (0.29%), as reported by Financial Times market data."
+    "observation_type": "Brent crude futures intraday quotation reported by Reuters",
+    "source_url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
+    "observation_time_note": "December 10, 2026 at 13:45 GMT, $90.38/bbl, up $0.68 (0.76%), as reported by Reuters."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
