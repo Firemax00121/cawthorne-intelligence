@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "86.92",
+    "price": "86.06",
     "verified_date": "11 DEC",
     "source_label": "Reuters · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-11T08:47:42Z",
+    "refreshed_at_utc": "2026-12-11T09:47:40Z",
     "observation_date_utc": "2026-12-11",
     "observation_type": "Brent crude futures intraday quotation reported by Reuters",
     "source_url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-    "observation_time_note": "December 11, 2026 at 07:22 GMT, $86.92/bbl, down 3.6%, as reported by Reuters."
+    "observation_time_note": "December 11, 2026 at 08:52 GMT, $86.06/bbl, down 4.6%, as reported by Reuters."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
