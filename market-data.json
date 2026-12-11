@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "84.51",
+    "price": "84.77",
     "verified_date": "11 DEC",
-    "source_label": "REUTERS · BRENT",
-    "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-11T17:47:39Z",
+    "source_label": "FT · BRENT",
+    "status_label": "OBSERVED · SETTLEMENT",
+    "refreshed_at_utc": "2026-12-11T21:47:40Z",
     "observation_date_utc": "2026-12-11",
-    "observation_type": "Reuters reported Brent crude futures intraday quotation",
-    "source_url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-    "observation_time_note": "December 11, 2026 at 16:36 GMT, $84.51/bbl, down $5.67 or 6.29%, Reuters reported Brent futures."
+    "observation_type": "Financial Times reported Brent futures daily settlement",
+    "source_url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
+    "observation_time_note": "December 11, 2026 daily settlement: $84.77/bbl, reported by Financial Times and corroborated by AP. Exact settlement time not verified."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
