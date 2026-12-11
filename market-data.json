@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "85.18",
+    "price": "84.51",
     "verified_date": "11 DEC",
-    "source_label": "ICE · BRENT",
+    "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-11T15:47:40Z",
+    "refreshed_at_utc": "2026-12-11T17:47:39Z",
     "observation_date_utc": "2026-12-11",
-    "observation_type": "ICE Brent crude futures February 2027 delayed intraday quotation",
-    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
-    "observation_time_note": "December 11, 2026 at 14:06 GMT, $85.18/bbl, down 5.544%, February 2027 contract, ICE delayed market data."
+    "observation_type": "Reuters reported Brent crude futures intraday quotation",
+    "source_url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+    "observation_time_note": "December 11, 2026 at 16:36 GMT, $84.51/bbl, down $5.67 or 6.29%, Reuters reported Brent futures."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
