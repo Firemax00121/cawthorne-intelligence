@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "85.39",
+    "price": "85.95",
     "verified_date": "14 DEC",
-    "source_label": "REUTERS · BRENT",
+    "source_label": "FT · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-14T09:47:40Z",
+    "refreshed_at_utc": "2026-12-14T11:47:40Z",
     "observation_date_utc": "2026-12-14",
     "observation_type": "Brent crude futures, reported market observation",
-    "source_url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
-    "observation_time_note": "December 14, 2026, 08:30 GMT: $85.39/bbl, Reuters reported futures price, not official settlement or Dated Brent."
+    "source_url": "https://markets.ft.markitdigital.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
+    "observation_time_note": "December 14, 2026, 10:53 GMT: $85.95/bbl, Financial Times delayed ICE Brent futures quote (IB.1:IEU), not official settlement or Dated Brent."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
