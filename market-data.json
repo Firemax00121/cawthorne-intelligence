@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "85.74",
+    "price": "85.41",
     "verified_date": "14 DEC",
-    "source_label": "OILPRICEAPI · ICE BRENT",
+    "source_label": "ICE · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-14T07:47:39Z",
+    "refreshed_at_utc": "2026-12-14T08:47:40Z",
     "observation_date_utc": "2026-12-14",
-    "observation_type": "Indicative ICE Brent front-month futures (February 2027), via OilPriceAPI",
-    "source_url": "https://www.oilpriceapi.com/live/brent-crude-oil-price",
-    "observation_time_note": "December 14, 2026, 06:51 UTC: $85.74/bbl, indicative last price, not official ICE settlement or Dated Brent."
+    "observation_type": "ICE Brent front-month futures (February 2027), delayed last price",
+    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018439&span=3",
+    "observation_time_note": "December 14, 2026, 07:22 GMT: $85.41/bbl, ICE delayed last price, not official settlement or Dated Brent."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
