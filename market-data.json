@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "84.51",
-    "verified_date": "11 DEC",
-    "source_label": "ICE · BRENT",
-    "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-12T22:47:40Z",
-    "observation_date_utc": "2026-12-11",
-    "observation_type": "ICE February 2027 Brent futures last traded quotation",
-    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
-    "observation_time_note": "December 11, 2026 22:59 GMT: $84.51/bbl, ICE reported change -0.307%. Delayed last quotation, not settlement."
+    "price": "84.92",
+    "verified_date": "13 DEC",
+    "source_label": "WSJ · BRENT",
+    "status_label": "OBSERVED · REPORTED",
+    "refreshed_at_utc": "2026-12-14T00:47:40Z",
+    "observation_date_utc": "2026-12-13",
+    "observation_type": "Front-month Brent futures quotation reported by Dow Jones Market Talk",
+    "source_url": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e",
+    "observation_time_note": "December 13, 2026, 23:56 GMT report: front-month Brent $84.92/bbl, up 0.2% as reported; exact trade timestamp not supplied. Not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
