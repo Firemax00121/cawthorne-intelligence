@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "84.61",
+    "price": "84.83",
     "verified_date": "15 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-15T07:47:40Z",
+    "refreshed_at_utc": "2026-12-15T08:47:40Z",
     "observation_date_utc": "2026-12-15",
     "observation_type": "Brent crude futures, Reuters-reported intraday observation",
-    "source_url": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-list-2",
-    "observation_time_note": "December 15, 2026 at 03:53 GMT: Reuters reported Brent futures at $84.61/bbl, down $0.17 or 0.2%. Intraday observation, not settlement; direct ICE verification unavailable."
+    "source_url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+    "observation_time_note": "December 15, 2026 at 07:48 GMT: Reuters reported Brent futures at $84.83/bbl, up $0.05 or 0.1%. Intraday observation, not settlement; direct ICE verification unavailable."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
