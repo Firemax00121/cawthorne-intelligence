@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "84.78",
-    "verified_date": "14 DEC",
+    "price": "84.61",
+    "verified_date": "15 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-14T20:47:39Z",
-    "observation_date_utc": "2026-12-14",
-    "observation_type": "Brent crude futures, Reuters-reported settlement",
-    "source_url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
-    "observation_time_note": "December 14, 2026: Reuters reported Brent futures settled at $84.78/bbl, up $0.01. Exact settlement timestamp not supplied; not independently verified against ICE settlement data."
+    "refreshed_at_utc": "2026-12-15T07:47:40Z",
+    "observation_date_utc": "2026-12-15",
+    "observation_type": "Brent crude futures, Reuters-reported intraday observation",
+    "source_url": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-list-2",
+    "observation_time_note": "December 15, 2026 at 03:53 GMT: Reuters reported Brent futures at $84.61/bbl, down $0.17 or 0.2%. Intraday observation, not settlement; direct ICE verification unavailable."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-12-14T21:47:41Z",
-  "terminal_status_date_chicago": "2026-12-14"
+  "terminal_status_date_chicago": "2026-12-15"
 }
