@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "83.76",
+    "price": "83.81",
     "verified_date": "16 DEC",
-    "source_label": "FINANCIAL TIMES · BRENT",
+    "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-16T06:47:40Z",
+    "refreshed_at_utc": "2026-12-16T09:47:40Z",
     "observation_date_utc": "2026-12-16",
-    "observation_type": "Brent crude futures, delayed intraday market quotation (IB.1:IEU)",
-    "source_url": "https://markets.ft.markitdigital.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
-    "observation_time_note": "December 16, 2026 at 05:16 GMT: Financial Times reported Brent at $83.76/bbl, up $0.590 or 0.71%. Data delayed at least 10 minutes; not settlement."
+    "observation_type": "Brent crude futures, intraday market quotation",
+    "source_url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
+    "observation_time_note": "December 16, 2026 at 08:13 GMT: Reuters reported Brent at $83.81/bbl, up 0.8%. Intraday observation, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
