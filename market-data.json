@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.32",
+    "price": "89.66",
     "verified_date": "17 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-17T19:47:41Z",
+    "refreshed_at_utc": "2026-12-17T20:47:43Z",
     "observation_date_utc": "2026-12-17",
-    "observation_type": "Brent crude futures, intraday quotation",
+    "observation_type": "Brent crude futures, reported daily settlement",
     "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-    "observation_time_note": "December 17, 2026, 18:17 GMT: Reuters reported Brent futures at $89.32/bbl, up $3.14 (3.64%)."
+    "observation_time_note": "December 17, 2026: Reuters reported Brent futures settled at $89.66/bbl, up $3.48."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
