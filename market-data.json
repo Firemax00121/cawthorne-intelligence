@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.01",
+    "price": "90.46",
     "verified_date": "18 DEC",
-    "source_label": "REUTERS · BRENT",
-    "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-19T01:47:40Z",
+    "source_label": "ICE · BRENT",
+    "status_label": "OBSERVED · DELAYED",
+    "refreshed_at_utc": "2026-12-19T06:47:40Z",
     "observation_date_utc": "2026-12-18",
-    "observation_type": "Brent crude futures, reported daily settlement",
-    "source_url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-    "observation_time_note": "December 18, 2026: Reuters reported Brent settled at $90.01/bbl, up 0.4% on the day."
+    "observation_type": "ICE Brent crude futures February 2027, delayed last trade",
+    "source_url": "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5280993",
+    "observation_time_note": "December 18, 2026, 21:15 GMT: ICE reported last price $90.460/bbl, +0.892%; delayed data, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-12-17T09:47:41Z",
-  "terminal_status_date_chicago": "2026-12-18"
+  "terminal_status_date_chicago": "2026-12-19"
 }
