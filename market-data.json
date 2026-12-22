@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "93.22",
+    "price": "93.26",
     "verified_date": "22 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-22T14:47:40Z",
+    "refreshed_at_utc": "2026-12-22T17:47:40Z",
     "observation_date_utc": "2026-12-22",
     "observation_type": "Brent crude futures, Reuters reported intraday observation",
     "source_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
-    "observation_time_note": "December 22, 2026 at 14:29 GMT: Reuters reported Brent futures at $93.22/bbl, up $2.61 (2.9%)."
+    "observation_time_note": "December 22, 2026 at 17:13 GMT: Reuters reported Brent futures at $93.26/bbl, up $2.65 (2.92%)."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
