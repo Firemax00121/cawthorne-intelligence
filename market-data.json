@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "92.94",
+    "price": "92.29",
     "verified_date": "23 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-23T06:47:43Z",
+    "refreshed_at_utc": "2026-12-23T08:47:53Z",
     "observation_date_utc": "2026-12-23",
     "observation_type": "Brent crude futures, Reuters reported intraday quotation",
     "source_url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
-    "observation_time_note": "December 23, 2026, 05:30 GMT: Reuters reported Brent futures at $92.94/bbl, down $0.96 (1%)."
+    "observation_time_note": "December 23, 2026, 07:30 GMT: Reuters reported Brent futures at $92.29/bbl, down $1.61 (1.7%)."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
