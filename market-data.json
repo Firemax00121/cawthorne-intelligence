@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.02",
+    "price": "90.80",
     "verified_date": "24 DEC",
-    "source_label": "REUTERS · BRENT",
+    "source_label": "ENERGYNOW · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-24T15:47:39Z",
+    "refreshed_at_utc": "2026-12-25T13:47:40Z",
     "observation_date_utc": "2026-12-24",
-    "observation_type": "Brent crude futures, Reuters reported intraday quotation",
-    "source_url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
-    "observation_time_note": "December 24, 2026, 14:39 GMT: Reuters reported Brent futures at $90.02/bbl, down $0.63 (0.7%)."
+    "observation_type": "February 2027 Brent crude futures, reported closing settlement",
+    "source_url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
+    "observation_time_note": "December 24, 2026 closing settlement: EnergyNow reports $90.80/bbl, citing Reuters settlement prices; corroborated by Global Oil Shock citing CNBC ICE data and Dow Jones. Direct ICE confirmation unavailable."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
