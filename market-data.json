@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.90",
-    "verified_date": "27 DEC",
-    "source_label": "COMMODITYPRICEAPI · BRENT",
+    "price": "89.79",
+    "verified_date": "28 DEC",
+    "source_label": "ICE · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-28T00:47:39Z",
-    "observation_date_utc": "2026-12-27",
-    "observation_type": "February 2027 ICE Brent crude futures, delayed last trade",
-    "source_url": "https://www.commoditypriceapi.com/tools/brentoil-fut-feb27/prices",
-    "observation_time_note": "Source displays 11:34 PM, 12/27/26; delayed last trade, not settlement. Previous reported settlement $90.80 on December 24. Direct ICE quote unavailable."
+    "refreshed_at_utc": "2026-12-28T01:47:40Z",
+    "observation_date_utc": "2026-12-28",
+    "observation_type": "February 2027 ICE Brent crude futures, last trade",
+    "source_url": "https://www.ice.com/products/219/Murban-Crude-Oil-Futures/data",
+    "observation_time_note": "ICE last trade 2026-12-28 01:09 GMT (December 27 Chicago); exchange page updated 01:20 GMT. Not settlement. Previous settlement $90.80 December 24."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
