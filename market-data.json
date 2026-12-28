@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.79",
+    "price": "90.67",
     "verified_date": "28 DEC",
-    "source_label": "ICE · BRENT",
+    "source_label": "Reuters · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-28T01:47:40Z",
+    "refreshed_at_utc": "2026-12-28T06:47:39Z",
     "observation_date_utc": "2026-12-28",
-    "observation_type": "February 2027 ICE Brent crude futures, last trade",
-    "source_url": "https://www.ice.com/products/219/Murban-Crude-Oil-Futures/data",
-    "observation_time_note": "ICE last trade 2026-12-28 01:09 GMT (December 27 Chicago); exchange page updated 01:20 GMT. Not settlement. Previous settlement $90.80 December 24."
+    "observation_type": "Brent crude futures, Reuters reported intraday quotation (contract month not specified)",
+    "source_url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+    "observation_time_note": "Reuters reported $90.67 at 05:10 GMT on 2026-12-28 (December 27 Chicago), down 13 cents or 0.14%. Not settlement. ICE direct quote was older (01:09 GMT)."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-12-22T15:47:53Z",
-  "terminal_status_date_chicago": "2026-12-27"
+  "terminal_status_date_chicago": "2026-12-28"
 }
