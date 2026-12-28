@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.61",
+    "price": "90.88",
     "verified_date": "28 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-28T13:47:43Z",
+    "refreshed_at_utc": "2026-12-28T14:47:40Z",
     "observation_date_utc": "2026-12-28",
     "observation_type": "Brent crude futures, intraday quotation (contract month not explicitly stated by Reuters)",
     "source_url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-    "observation_time_note": "Reuters reported $90.61 at 13:02 GMT on 2026-12-28, down 19 cents or 0.21%. Intraday quotation, not settlement."
+    "observation_time_note": "Reuters reported $90.88 at 14:15 GMT on 2026-12-28, up 8 cents or 0.09%. Intraday quotation, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
