@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.95",
+    "price": "90.07",
     "verified_date": "29 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-29T09:47:39Z",
+    "refreshed_at_utc": "2026-12-29T12:47:40Z",
     "observation_date_utc": "2026-12-29",
     "observation_type": "Brent intraday observation reported by Reuters; contract month not explicitly specified",
     "source_url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
-    "observation_time_note": "December 29 2026 at 09:01 GMT: Reuters reported Brent at $90.95 per barrel, up 0.9%. December 29 Chicago local date."
+    "observation_time_note": "December 29 2026 at 11:38 GMT: Reuters reported Brent at $90.07 per barrel, down 0.1%. December 29 Chicago local date."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
