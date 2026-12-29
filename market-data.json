@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.15",
-    "verified_date": "28 DEC",
+    "price": "90.56",
+    "verified_date": "29 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-28T20:47:40Z",
-    "observation_date_utc": "2026-12-28",
-    "observation_type": "Brent futures daily settlement reported by Reuters; contract month not explicitly specified",
-    "source_url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-    "observation_time_note": "December 28 settlement $90.15, down 0.7% per Reuters; corroborated by WSJ and FinancialJuice (published 19:53 UTC, down $0.65 or 0.72%). Exact settlement timestamp not stated in reports."
+    "refreshed_at_utc": "2026-12-29T02:47:39Z",
+    "observation_date_utc": "2026-12-29",
+    "observation_type": "Brent futures intraday observation reported by Reuters; contract month not explicitly specified",
+    "source_url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+    "observation_time_note": "December 29 at 01:05 GMT, $90.56, up $0.41 or 0.5% per Reuters. December 28 Chicago local date."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
