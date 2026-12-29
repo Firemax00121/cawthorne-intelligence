@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.92",
+    "price": "90.27",
     "verified_date": "29 DEC",
-    "source_label": "REUTERS · BRENT",
+    "source_label": "ICE · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-29T14:47:41Z",
+    "refreshed_at_utc": "2026-12-29T15:47:39Z",
     "observation_date_utc": "2026-12-29",
-    "observation_type": "Brent intraday observation reported by Reuters; contract month not explicitly specified",
-    "source_url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
-    "observation_time_note": "December 29 2026 at 13:20 GMT: Reuters reported Brent at $89.92 per barrel, down 0.3%. December 29 Chicago local date."
+    "observation_type": "ICE Futures Europe Brent February 2027 futures intraday observation",
+    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+    "observation_time_note": "December 29 2026 at 14:30 GMT: ICE reported February 2027 Brent futures at $90.27 per barrel, up 0.133%. December 29 Chicago local date."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
