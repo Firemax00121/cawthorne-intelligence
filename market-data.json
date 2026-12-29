@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.80",
+    "price": "91.40",
     "verified_date": "29 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-29T03:47:39Z",
+    "refreshed_at_utc": "2026-12-29T04:47:39Z",
     "observation_date_utc": "2026-12-29",
     "observation_type": "Brent intraday observation reported by Reuters; contract month not explicitly specified",
-    "source_url": "https://www.reuters.com/world/india/rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-focus-2026-12-29/",
-    "observation_time_note": "December 29 Reuters report: Brent last up 0.8% at $90.80 per barrel; exact quote time not specified. December 28 Chicago local date."
+    "source_url": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
+    "observation_time_note": "December 29 Reuters report covering Indian equities at 09:55 IST: Brent rose 1.3% to $91.40 per barrel; exact Brent quote time not specified. December 28 Chicago local date."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
