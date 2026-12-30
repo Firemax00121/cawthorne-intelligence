@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "89.37",
-    "verified_date": "29 DEC",
+    "price": "88.62",
+    "verified_date": "30 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-29T20:47:42Z",
-    "observation_date_utc": "2026-12-29",
-    "observation_type": "Reuters Brent crude futures settlement",
-    "source_url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
-    "observation_time_note": "December 29 2026: Reuters reported Brent crude futures settled at $89.37 per barrel, down 0.87%. MarketWatch corroborated February 2027 contract. Exact settlement timestamp not supplied."
+    "refreshed_at_utc": "2026-12-30T02:47:39Z",
+    "observation_date_utc": "2026-12-30",
+    "observation_type": "Reuters Brent crude futures intraday observation",
+    "source_url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+    "observation_time_note": "December 30 2026 at 01:27 GMT: Reuters reported Brent crude futures at $88.62 per barrel, down $0.75 or 0.84%. Contract month not specified in report."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
