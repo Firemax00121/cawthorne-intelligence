@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "88.55",
+    "price": "88.35",
     "verified_date": "30 DEC",
-    "source_label": "ICE FUTURES EUROPE · BRENT",
+    "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-30T04:47:41Z",
+    "refreshed_at_utc": "2026-12-30T05:48:10Z",
     "observation_date_utc": "2026-12-30",
-    "observation_type": "ICE Brent crude futures February 2027 intraday observation",
-    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=5166940&span=2",
-    "observation_time_note": "December 30 2026 at 02:47 GMT: ICE February 2027 Brent futures last $88.55 per barrel; exchange displayed change -1.775%."
+    "observation_type": "Brent crude futures intraday observation",
+    "source_url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+    "observation_time_note": "December 30 2026 at 04:20 GMT: Reuters reported Brent crude futures at $88.35 per barrel, down $1.02 or 1.1%; contract month not specified."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
