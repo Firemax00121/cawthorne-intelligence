@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "87.43",
+    "price": "87.32",
     "verified_date": "31 DEC",
-    "source_label": "REUTERS · BRENT",
-    "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-31T05:47:39Z",
+    "source_label": "FT · BRENT",
+    "status_label": "OBSERVED · DELAYED",
+    "refreshed_at_utc": "2026-12-31T06:47:39Z",
     "observation_date_utc": "2026-12-31",
-    "observation_type": "Brent crude futures reported intraday quote",
-    "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-    "observation_time_note": "December 31 2026 04:20 GMT: Reuters reported Brent $87.43/bbl, up $3.11 (3.7%). Intraday quote, not settlement; contract month not explicitly stated in retrieved report."
+    "observation_type": "Brent crude oil delayed intraday quote (IB.1:IEU)",
+    "source_url": "https://markets.ctc.ft.markitdigital.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil",
+    "observation_time_note": "December 31 2026 05:18 GMT: Financial Times market data reported Brent $87.32/bbl, up $3.00 (3.56%). Delayed at least 10 minutes; not settlement; contract month not explicitly stated."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
@@ -27,5 +27,5 @@
     "verified_date": "08 APR 2026"
   },
   "deployment_refresh_at_utc": "2026-12-22T15:47:53Z",
-  "terminal_status_date_chicago": "2026-12-30"
+  "terminal_status_date_chicago": "2026-12-31"
 }
