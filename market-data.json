@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "87.96",
+    "price": "88.80",
     "verified_date": "31 DEC",
     "source_label": "REUTERS · BRENT",
     "status_label": "OBSERVED · REPORTED",
-    "refreshed_at_utc": "2026-12-31T08:47:39Z",
+    "refreshed_at_utc": "2026-12-31T10:47:39Z",
     "observation_date_utc": "2026-12-31",
     "observation_type": "Brent crude futures reported intraday quote",
     "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-    "observation_time_note": "December 31 2026 07:33 GMT: Reuters reported Brent futures $87.96/bbl, up $3.64 (4.3%). Intraday quote, not settlement; contract month not explicitly stated."
+    "observation_time_note": "December 31 2026 09:03 GMT: Reuters reported Brent futures $88.80/bbl, up $4.48 (5.3%). Intraday quote, not settlement; contract month not explicitly stated."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
