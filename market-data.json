@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "88.98",
+    "price": "89.41",
     "verified_date": "31 DEC",
     "source_label": "ICE FUTURES EUROPE",
     "status_label": "OBSERVED · DELAYED",
-    "refreshed_at_utc": "2026-12-31T14:47:52Z",
+    "refreshed_at_utc": "2026-12-31T15:47:42Z",
     "observation_date_utc": "2026-12-31",
     "observation_type": "ICE Brent March 2027 futures delayed intraday quote",
-    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=5430843&span=2",
-    "observation_time_note": "December 31 2026 13:19 GMT: ICE March 2027 Brent futures $88.98/bbl, +5.527%. Delayed last price, not settlement."
+    "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+    "observation_time_note": "December 31 2026 14:31 GMT: ICE March 2027 Brent futures $89.41/bbl, +6.037%. Delayed last price, not settlement."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
