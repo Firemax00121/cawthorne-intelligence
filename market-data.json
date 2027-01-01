@@ -1,14 +1,14 @@
 {
   "brent": {
-    "price": "90.33",
+    "price": "90.15",
     "verified_date": "31 DEC",
-    "source_label": "REUTERS",
-    "status_label": "OBSERVED · REPORTED CLOSE",
-    "refreshed_at_utc": "2026-12-31T21:47:40Z",
+    "source_label": "ICE FUTURES EUROPE",
+    "status_label": "OBSERVED · LAST TRADE",
+    "refreshed_at_utc": "2027-01-01T01:47:40Z",
     "observation_date_utc": "2026-12-31",
-    "observation_type": "Brent crude futures reported year-end close",
-    "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-    "observation_time_note": "December 31 2026: Reuters reported Brent futures at $90.33/bbl, up $6.01 or 7.1%; WSJ corroborated the reported settlement. Exact observation time and direct ICE settlement not independently verified."
+    "observation_type": "March 2027 Brent crude futures last trade",
+    "source_url": "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5166942",
+    "observation_time_note": "ICE reports March 2027 last price $90.150/bbl at 19:59 GMT December 31, 2026, up 6.914%. Reported settlement of $90.33 is a distinct observation."
   },
   "cawthorne_tender": {
     "seller": "NNPC",
